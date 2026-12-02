@@ -7,3 +7,6 @@ Adding new line of code after 1st Commit
 Bug Fixed
 
 Adding line for Chron Pattern
+
+
+123456789
